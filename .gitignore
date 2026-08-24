@@ -1,0 +1,45 @@
+# ---- Terraform ----
+# downloaded provider plugins, local cache
+.terraform/
+*.tfstate
+# backups like terraform.tfstate.backup
+*.tfstate.*
+*.tfplan
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Lambda module build output (terraform-aws-modules/lambda creates zips
+# here when packaging your src/ + dependencies — regenerated every apply)
+builds/
+
+# ---- Terraform variable files that may hold secrets ----
+*.tfvars
+*.tfvars.json
+# If you want an example file to be shared/committed, name it explicitly
+# and un-ignore it, e.g.:
+# !terraform.tfvars.example
+
+# ---- Python ----
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# ---- Leftover files from manual testing ----
+# created by `aws lambda invoke ... response.json`
+response.json
+# old manual packaging artifact, module handles this now
+function.zip
+
+# ---- OS / editor noise ----
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
