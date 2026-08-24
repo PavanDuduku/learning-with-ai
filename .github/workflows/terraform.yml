@@ -17,7 +17,7 @@ jobs:
   detect-projects:
     runs-on: ubuntu-latest
     outputs:
-      matrix: ${{ steps.changed-projects.outputs.matrix }}
+      matrix: ${{ steps.changed-projects.outputs.all_changed_files }}
       has_changes: ${{ steps.changed-projects.outputs.any_changed }}
     steps:
       - uses: actions/checkout@v7.0.1
@@ -33,6 +33,9 @@ jobs:
           dir_names: true
           dir_names_max_depth: 2
           matrix: true
+      
+      - name: List all changed files
+        run: echo '${{ steps.changed-projects.outputs.all_changed_files }}'
 
   terraform:
     needs: detect-projects
