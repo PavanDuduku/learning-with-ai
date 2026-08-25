@@ -1,3 +1,3 @@
 provider "aws" {
-  profile = "default" # Uses the default profile from ~/.aws/config
+  region = "us-east-1"
 }
