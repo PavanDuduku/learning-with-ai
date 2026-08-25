@@ -9,7 +9,7 @@ on:
     paths: ["*/infra/**"]
 
 permissions:
-  id-token: write   # required for OIDC
+  id-token: write   # required to request the OIDC token
   contents: read
   pull-requests: write   # required to post the plan as a PR comment
 

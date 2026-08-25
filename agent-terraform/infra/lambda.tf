@@ -3,7 +3,7 @@ module "lambda_function" {
   version = "~> 8.0"
 
   function_name = "agent-service"
-  handler       = "handler.lambda_handler"   # note: handler.py, not lambda_function.py
+  handler       = "handler.lambda_handler" # note: handler.py, not lambda_function.py
   runtime       = "python3.13"
   timeout       = 30
   memory_size   = 256

@@ -1,6 +1,7 @@
 # ---- Terraform ----
 # downloaded provider plugins, local cache
 .terraform/
+.terraform.*
 *.tfstate
 # backups like terraform.tfstate.backup
 *.tfstate.*
